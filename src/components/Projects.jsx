@@ -54,7 +54,7 @@ const PROJECTS = [
     description:
       "A personal journaling platform that recreates the feel of writing in a real diary with a paper-textured interface, handwriting-style editor, and voice-to-text input for natural entry writing. Added AI-powered writing assistance (text improvement, summarization, to-do extraction, growth suggestions) and an analytics dashboard.",
     tags: ["React.js", "FastAPI", "GroqAPI", "MongoDB"],
-    github: "https://github.com/hemu2125",
+    github: "https://github.com/Hemu2125/DearDairy",
     color: "from-orange-400 to-rose-400",
     live: "https://dear-dairy.vercel.app/",
     gradient: "from-orange-400 to-rose-400",
@@ -84,9 +84,9 @@ const PROJECTS = [
     description:
       "My personal portfolio website where I showcase the projects I have built, the skills I work with, and the experience I have gained. It features smooth animations, interactive 3D elements, and a clean responsive design for both desktop and mobile.",
     tags: ["React.js", "Tailwind CSS", "Framer Motion", "Three.js"],
-    github: "https://github.com/hemu2125/Hemanth-Portfolio",
+    github: "https://github.com/Hemu2125/Hemanth-portfolio",
     color: "from-amber-400 to-lime-500",
-    live: "/",
+    live: "https://hemanth-portfolio-alpha.vercel.app/",
     gradient: "from-amber-400 to-lime-500",
     tagStyle: {
       bg: "rgba(251,191,36,0.12)",

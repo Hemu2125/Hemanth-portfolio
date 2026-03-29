@@ -14,14 +14,13 @@ export default function About() {
               <div className="absolute top-0 right-0 w-64 h-64 bg-accent-blue/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2 group-hover:bg-accent-blue/20 transition-colors duration-500" />
               <h3 className="text-2xl font-display font-bold mb-4">Who I am</h3>
               <p className="text-muted-foreground text-lg leading-relaxed mb-6">
-                I am a Software Engineer specializing in Backend Development and Distributed Systems.
-                Currently pursuing my B.Tech in Computer Science and Engineering at NIT Durgapur,
-                I have a strong foundation in algorithms, system design, and building scalable applications.
+                I am a Computer Science graduate from NIT Durgapur with hands-on experience building
+                full-stack and backend-focused applications. I enjoy turning ideas into reliable products and
+                writing clean, maintainable code that works well in real-world use.
               </p>
               <p className="text-muted-foreground text-lg leading-relaxed">
-                My passion lies in solving complex technical challenges, whether it's optimizing database
-                replication latency or building robust real-time communication platforms. I thrive in environments
-                that demand high performance and clean architecture.
+                I am currently looking for software engineering opportunities where I can contribute from day one,
+                keep learning from strong teams, and build scalable systems that create measurable impact.
               </p>
             </div>
           </Reveal>
